@@ -1,0 +1,221 @@
+/* ============================================================
+   Ikigai Digital — Chainlit Dark Theme
+   Source of truth: https://ikigaidigital.io (live CSS extracted)
+   
+   Swatches:
+     Dark        #0C0028    Cyan     #2DFFFF
+     Dark-2      #050039    Purple   #7822FF
+     Dark-3      #161042    Muted    #D8D0EA
+     Dark-4      #332651    Light-2  #DADADA
+     Dark-5      #241D58    Error    #ED0000
+   
+   Chainlit 2.x = shadcn/ui + Tailwind. Override .dark {} vars.
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ============ Theme Variables ============ */
+
+.dark {
+    /* Backgrounds */
+    --background: 258 100% 8%;
+    /* #0C0028  */
+    --foreground: 0 0% 100%;
+    /* white    */
+
+    /* Cards */
+    --card: 248 62% 16%;
+    /* #161042  */
+    --card-foreground: 0 0% 100%;
+
+    /* Popovers / menus */
+    --popover: 248 62% 16%;
+    --popover-foreground: 0 0% 100%;
+
+    /* Primary — Purple */
+    --primary: 268 100% 57%;
+    /* #7822FF  */
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary — Dark-4 button bg */
+    --secondary: 263 27% 24%;
+    /* #332651  */
+    --secondary-foreground: 0 0% 100%;
+
+    /* Muted surfaces */
+    --muted: 263 27% 24%;
+    --muted-foreground: 264 41% 87%;
+    /* #D8D0EA  */
+
+    /* Accent — Cyan (used for highlights, focus) */
+    --accent: 180 100% 59%;
+    /* #2DFFFF  */
+    --accent-foreground: 258 100% 8%;
+
+    /* Destructive */
+    --destructive: 0 100% 46%;
+    /* #ED0000  */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders & inputs */
+    --border: 263 27% 24%;
+    /* #332651  */
+    --input: 263 27% 24%;
+    --ring: 180 100% 59%;
+    /* Cyan focus ring — matches ikigai input focus */
+
+    /* Sidebar */
+    --sidebar-background: 260 100% 7%;
+    /* #050039  */
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-border: 263 27% 24%;
+    --sidebar-accent: 248 62% 16%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-primary: 268 100% 57%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-ring: 180 100% 59%;
+    /* Cyan     */
+
+    --radius: 0.75rem;
+}
+
+/* ============ Typography ============ */
+
+body,
+html {
+    font-family: 'Inter', Arial, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+/* Headings — light weight, like the site */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 300 !important;
+    letter-spacing: -0.01em;
+    line-height: 1.1 !important;
+}
+
+h1 {
+    font-size: 3rem !important;
+}
+
+h2 {
+    font-size: 2.25rem !important;
+}
+
+h3 {
+    font-size: 1.5rem !important;
+}
+
+/* Keep monospace for code */
+pre *,
+code *,
+.font-mono,
+[class*="font-mono"] {
+    font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace !important;
+}
+
+/* ============ Links — Cyan ============ */
+
+a {
+    color: #2DFFFF !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    text-decoration: underline !important;
+}
+
+/* ============ Code — Cyan on Dark-2 ============ */
+
+pre,
+code,
+[class*="hljs"] {
+    background-color: #050039 !important;
+    color: #2DFFFF !important;
+}
+
+pre {
+    border: 1px solid #332651 !important;
+    border-radius: 0.5rem !important;
+    overflow-x: auto !important;
+}
+
+/* ============ Blockquotes — Cyan left border (from site) ============ */
+
+blockquote {
+    border-left: 2px solid #2DFFFF !important;
+    padding: 0.75rem 1.25rem !important;
+    font-size: 1.25rem !important;
+    line-height: 1.5 !important;
+    margin-bottom: 0 !important;
+}
+
+/* ============ Tool / CoT steps — Cyan accent ============ */
+
+[class*="tool"],
+[class*="step-container"] details {
+    border-left: 3px solid #2DFFFF !important;
+    border-radius: 0.5rem !important;
+}
+
+/* ============ Buttons — full-round like the site ============ */
+
+button {
+    border-radius: 100vw !important;
+    font-weight: 600 !important;
+    font-size: 0.88rem !important;
+    transition: all 0.2s ease !important;
+}
+
+/* ============ Divider — gradient fade like the site ============ */
+
+hr {
+    border: none !important;
+    height: 1px !important;
+    background-image: linear-gradient(90deg,
+            #0C0028,
+            #332651 50%,
+            #0C0028) !important;
+}
+
+/* ============ Scrollbar ============ */
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0C0028;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #332651;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #7822FF;
+}
+
+/* ============ Tables ============ */
+
+th {
+    background-color: #161042 !important;
+    color: #2DFFFF !important;
+    border: 1px solid #332651 !important;
+    padding: 0.5rem 1rem !important;
+}
+
+td {
+    border: 1px solid #332651 !important;
+    padding: 0.5rem 1rem !important;
+}

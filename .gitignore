@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Chainlit
+.chainlit/
+.files/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Test artifacts
+test_integration.txt
+
+# Misc
+*.bak
+*.tmp
